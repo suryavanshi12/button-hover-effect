@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bubbles</title>
+  <style>
+    .bubble-section {
+      display: flex;
+      gap: 40px;
+      justify-content: center;
+      margin-top: 80px;
+    }
+
+    .bubble {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    /* Bubble floating animation */
+    @keyframes float {
+      0% {
+        transform: translateY(0px);
+      }
+
+      50% {
+        transform: translateY(-20px);
+      }
+
+      100% {
+        transform: translateY(0px);
+      }
+    }
+
+    /* Different timing for natural effect */
+    .bubble1 {
+      animation-duration: 9.5s;
+      position: absolute;
+      left: 50px;
+      top: 50%;
+    }
+
+    .bubble2 {
+      animation-duration: 4s;
+      animation-delay: 8.3s;
+      position: absolute;
+      right: 50px;
+      top: 30%;
+    }
+
+    .bubble3 {
+      animation-duration: 4.5s;
+      animation-delay: 9.6s;
+    }
+
+    .bubble4 {
+      animation-duration: 5s;
+      animation-delay: 7.9s;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="bubble-section">
+    <img src="https://cdn.shopify.com/s/files/1/0291/3743/6771/files/clear_whey.png?v=1747900871"
+      class="bubble bubble1">
+    <img src="https://cdn.shopify.com/s/files/1/0291/3743/6771/files/clear_whey.png?v=1747900871"
+      class="bubble bubble2">
+    <img src="https://cdn.shopify.com/s/files/1/0291/3743/6771/files/clear_whey.png?v=1747900871"
+      class="bubble bubble3">
+    <img src="https://cdn.shopify.com/s/files/1/0291/3743/6771/files/clear_whey.png?v=1747900871"
+      class="bubble bubble4">
+  </div>
+
+</body>
+
+</html>

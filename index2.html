@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    button {
+      background: #fff;
+      color: #120943;
+      border-radius: 5px;
+      padding: 10px 30px;
+      font-size: 18px;
+      display: inline-block;
+      overflow: hidden;
+    }
+
+    .hover-background {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hover-background::after,
+    .hover-background::before {
+      content: "";
+      display: block;
+      width: 0;
+      height: 100%;
+      color: #fff;
+      z-index: -1;
+      /* background: #120943; */
+      overflow: hidden;
+      transition: all 0.5s ease;
+    }
+
+    .hover-background::before {
+      position: absolute;
+      top: 0;
+      left: -10px;
+      background-color: red;
+      transform: skewX(-20deg);
+    }
+
+    .hover-background::after {
+      position: absolute;
+      top: 0;
+      right: -10px;
+      background-color: blue;
+      transform: skewX(-20deg);
+    }
+
+    .hover-background:hover::after {
+      width: 57%;
+    }
+
+    .hover-background:hover::before {
+      width: 57%;
+    }
+
+    .hover-background:hover {
+      color: #fff;
+    }
+  </style>
+</head>
+
+<body>
+
+  <button class="hover-background">Click Now</button>
+
+</body>
+
+</html>

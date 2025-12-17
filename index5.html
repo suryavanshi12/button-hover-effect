@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Button Slide Hover Effect</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <style>
+    .slide-btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 250px;
+      height: 50px;
+      padding: 12px 28px;
+      border: 2px solid #000;
+      border-radius: 50px;
+      background-color: transparent;
+      color: #000;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      overflow: hidden;
+      white-space: nowrap;
+      transition: background 0.35s ease, color 0.35s ease;
+    }
+
+    .slide-btn:hover {
+      background: #000;
+      color: #fff;
+    }
+
+    .slide-btn-default {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      transition: transform .45s ease, opacity .35s ease;
+      z-index: 1;
+      font-size: 16px;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .slide-btn-default i {
+      font-size: 26px;
+    }
+
+    .slide-btn:hover .slide-btn-default {
+      transform: translateX(-150%);
+      opacity: 0;
+    }
+
+    .slide-btn-hover {
+      position: absolute;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      left: 50%;
+      transform: translateX(150%);
+      opacity: 0;
+      transition: transform .45s ease, opacity .45s ease;
+      z-index: 2;
+    }
+
+    .slide-btn:hover .slide-btn-hover {
+      transform: translateX(-50%);
+      opacity: 1;
+    }
+
+    .slide-btn-icon {
+      width: 22px;
+      height: 22px;
+      object-fit: contain;
+    }
+  </style>
+</head>
+
+<body>
+
+  <button class="slide-btn">
+    <span class="slide-btn-default">Hover Now <i class="fa fa-angle-right"></i></span>
+
+    <span class="slide-btn-hover">
+      <img src="https://cdn.shopify.com/s/files/1/0291/3743/6771/files/Logo-BM-White.png?v=1747395614" alt="icon"
+        class="slide-btn-icon">
+      <span>Check Now</span>
+    </span>
+  </button>
+
+  <div>
+    <span>&#128526;</span>
+    <span>&#128575;</span>
+    <span>&#128525;</span>
+    <span>&#128524;</span>
+    <span>&#128514;</span>
+    <span>&#128513;</span>
+    <span>&#128554;</span>
+    <span>&#128507;</span>
+    <span>&#127881;</span>
+    <span>&#129803;</span>
+    <span>&#128523;</span>
+    <span>&#100843;</span>
+  </div>
+</body>
+
+</html>
