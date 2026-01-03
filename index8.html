@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .inner-box {
+      position: relative;
+    }
+
+    .image-box {
+      position: relative;
+      height: 248px;
+      width: 245px;
+      border-radius: 50%;
+      padding: 27px 22px;
+      margin: 0 auto 5px;
+      background: #fff;
+    }
+
+    .image-box:before {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 50%;
+      border: 5px solid #e3e3e352;
+      border-top: 0;
+      content: "";
+      border-radius: 0 0 200px 200px;
+      -webkit-transition: .7s;
+      transition: .7s;
+    }
+
+    .image-box .image {
+      position: relative;
+      height: 200px;
+      width: 200px;
+      border-radius: 50%;
+      overflow: hidden;
+      margin-bottom: 0;
+      z-index: 1;
+      box-shadow: 0 0 14px 0 #8f8f8f85;
+    }
+
+    .image-box .image img {
+      width: 100%;
+      -webkit-transition: .4s;
+      transition: .4s;
+    }
+
+    .image-box:after {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 50%;
+      border: 5px solid #bdbdbd;
+      border-top: 0 !important;
+      clip-path: polygon(50% 0, 50% 0, 50% 50%, 50% 100%, 50% 100%, 50% 50%);
+      content: "";
+      border-radius: 0 0 200px 200px;
+      transition: .7s
+    }
+
+    .inner-box:hover .image img {
+      transform: scale(1.1);
+      transform-origin: top center;
+    }
+
+    .inner-box:hover .image-box:after {
+      border: 5px solid blue;
+      clip-path: polygon(25% -70%, 75% -70%, 120% 50%, 75% 170%, 25% 170%, -20% 50%);
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="inner-box">
+    <div class="image-box">
+      <figure class="image"><img src="https://www.batterseawebexpert.com/wp-content/uploads/2024/02/vinay-kumar.webp"
+          alt="vinay-kumar-batterseawebexpert-manager">
+      </figure>
+    </div>
+  </div>
+
+</body>
+
+</html>
